@@ -25,7 +25,7 @@ public class Contact {
 	
 	public static void displayContact(Contact con) {
 		
-		System.out.println("Contact Details ");
+		
 		System.out.println("FirstName : "+con.firstName);
 		System.out.println("LastName : "+con.lastName);
 		System.out.println("Address : "+con.address);
