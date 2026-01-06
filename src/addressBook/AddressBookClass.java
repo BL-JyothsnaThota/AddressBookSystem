@@ -30,7 +30,10 @@ public class AddressBookClass {
 		
 	}
 	
-	
+	public void deleteContact(Contact person) {
+		contacts.remove(person);
+		System.out.println("Contact deleted");
+	}
 	
 	public void editContact(String firstName,Contact person) {
 		

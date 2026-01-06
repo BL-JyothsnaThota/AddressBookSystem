@@ -79,6 +79,16 @@ public class AddressBook {
 			System.out.println("There i no contact with this firstName");
 		
 		
+		System.out.println("enter FirstName to delete contact : ");
+		name=sc.nextLine();
+		contactIndex=contacts.searchByName(name);
 		
+		if(contactIndex!=-1) {
+			contacts.deleteContact(contacts.getContact(contactIndex));
+			
+			displayContacts(contacts);
+		}
+		else
+			System.out.println("There i no contact with this firstName");
 	}
 }
