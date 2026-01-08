@@ -1,5 +1,6 @@
 package addressBook;
 
+
 import java.util.Scanner;
 
 public class AddressBook {
@@ -24,6 +25,7 @@ public class AddressBook {
 		
 		Scanner sc=new Scanner(System.in);
 		boolean addmore;
+		
 		
 		AddressBookClass contacts=new AddressBookClass();
 		
